@@ -1283,7 +1283,7 @@
     "description": "Converts an uploaded image into a refined archival study style, expressive painting style, or museum-catalog plate treatment.",
     "category": "Art",
     "icon": "history_edu",
-    "featured": false,
+    "featured": true,
     "slug": "image-restyle",
     "instructions": "Upload an image with this prompt, then select the conversion style. Optionally upload a Style Reference image to align the style more closely.",
     "template": "",
@@ -1312,7 +1312,7 @@
         "id": "museum-catalog-watercolor",
         "name": "Museum Catalog Watercolor",
         "description": "Watercolor-and-graphite museum catalog plate.",
-        "template": "Convert the provided image to a refined antiquarian watercolor-and-graphite study on aged warm ivory paper, with the quiet authority of an early museum catalog plate or archaeological object record. Preserve the subject's essential silhouette, proportions, and identifying structure, but simplify it into a calm, formally centered archival study.\n\nUse a restrained but visible historic palette: smoky charcoal gray, soft black, faded umber, muted terracotta, pale blue-gray, warm ivory, and lightly oxidized brown-black linework. Build the image with thin graphite construction lines, delicate ink contours, translucent watercolor washes, and dry, slightly granular pigment. Edges should be precise but softly worn, with minor hand-rendered irregularities, subtle paper grain, faint staining, and a matte, time-aged surface.\n\nLighting should be flat, diffuse, and document-like, with minimal cast shadow and shallow pictorial depth. Forms should read as measured and stable, with controlled geometry, balanced symmetry where appropriate, and a composed frontal or near-frontal presentation. Use broad quiet areas of paper around the subject, a faint plate border, and restrained archival details such as small registration marks, light measurement ticks, or discreet handwritten notation only where they support the scholarly mood.\n\nThe rendering should feel precise but subdued: neither photorealistic nor cartoon-like. Emphasize calm observation, historical restraint, museum-object clarity, and a slightly faded decorative sensibility. Avoid saturated modern color, glossy digital finish, dramatic contrast, thick outlines, heavy shadows, expressive brushwork, cluttered composition, and overly crisp vector edges.",
+        "template": "Convert the provided image into a refined, architect-quality contemporary watercolor-and-graphite rendering on fresh, natural white heavy cotton paper, executed in the style of a formal architectural presentation study. Preserve the subject's exact architectural silhouette, proportions, and structural details, presenting it as a calm, formally centered elevation study.\n\nBuild the rendering with drafting precision: delicate, visible graphite construction lines, faint structural datum and alignment guides, precise ink contours, and translucent architectural watercolor washes applied with professional restraint. The technique should blend meticulous technical draftsmanship with luminous, granular watercolor washes—controlled, clean, and deliberate.\n\nUse a sophisticated architectural palette: crisp graphite grays, deep carbon black, soft slate and Prussian blue, subtle warm earth tones, pale sandstone, and cool muted mineral washes against the clean, unblemished natural cream of the paper. Edges must be crisp, taut, and disciplined, showing skilled human draftsmanship on immaculate archival paper without aging, staining, discoloration, or distressing.\n\nLighting should be clear, diffuse, and even, with light, precise architectural shadows and delicate tonal gradients that clearly articulate form, depth, and three-dimensional relief. The composition is centered with generous, quiet white paper margins, enclosed by a thin, crisp, understated single-line architectural frame.\n\nThe rendering should feel expertly disciplined and luminous: neither a photorealistic computer render nor a loose sketch. Emphasize crisp observation, architectural clarity, and fine, contemporary draftsman's craft. Avoid antiquing, artificial aging, yellowing, stains, foxing, fake deckled edges, handwriting, heavy calligraphy, saturated digital colors, or photorealistic clutter.",
         "variables": [],
         "image": "https://prompt-library-assets-009019643313.s3.amazonaws.com/prompt-previews/image-restyle-museum-catalog-watercolor-preview.png"
       },
@@ -1622,11 +1622,11 @@
         ]
       }
     ],
-    "showPalette": true,
+    "showPalette": false,
     "variationSelector": "visual",
     "variationSelectorTileMode": "details",
     "fullScreenModal": true,
-    "modifiedAt": "2026-07-23T04:47:51.948Z",
+    "modifiedAt": "2026-12-08T02:28:19.921Z",
     "customOrder": 0
   },
   {

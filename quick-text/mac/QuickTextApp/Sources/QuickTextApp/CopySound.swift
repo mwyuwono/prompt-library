@@ -20,19 +20,14 @@ enum CopySound {
     }
 
     private static var soundURL: URL? {
-        // SwiftPM resource bundle (swift run / swift build)
-        if let url = Bundle.module.url(forResource: "success", withExtension: "mp3") {
-            return url
-        }
-        // App bundle Resources (Quick Text.app)
         if let url = Bundle.main.url(forResource: "success", withExtension: "mp3") {
             return url
         }
-        // Direct .app Resources path when Bundle.main lookup misses (e.g. preview)
-        if let resources = Bundle.main.resourceURL {
-            let direct = resources.appendingPathComponent("success.mp3")
-            if FileManager.default.fileExists(atPath: direct.path) { return direct }
-        }
-        return nil
+
+        // SwiftPM's generated accessor traps if the bundle is missing.
+        let bundleName = "QuickTextApp_QuickTextApp"
+        let bundleURL = Bundle.main.url(forResource: bundleName, withExtension: "bundle")
+            ?? Bundle.main.bundleURL.appendingPathComponent("\(bundleName).bundle")
+        return Bundle(url: bundleURL)?.url(forResource: "success", withExtension: "mp3")
     }
 }

@@ -611,14 +611,14 @@
       ],
       "textColor" : "brown-22",
       "textReplacement" : {
-        "lastSyncedAt" : "2026-09-22T16:18:57Z",
-        "lastSyncedValue" : "Before you proceed, ask any questions needed for clarification. If you don’t have questions, proceed. ",
+        "lastSyncedAt" : "2026-12-07T18:21:56Z",
+        "lastSyncedValue" : "Ask any questions needed for clarification.",
         "shortcut" : "xint",
         "syncEnabled" : true
       },
       "title" : "Interview before proceeding",
-      "updatedAt" : "2026-10-01T02:10:00Z",
-      "value" : "Before you proceed, ask any questions needed for clarification. If you don’t have questions, proceed. ",
+      "updatedAt" : "2026-12-07T18:21:49Z",
+      "value" : "Ask any questions needed for clarification.",
       "visibility" : "public"
     },
     {
@@ -870,15 +870,15 @@
 
       ],
       "textReplacement" : {
-        "lastSyncedAt" : "2026-10-10T22:45:05Z",
-        "lastSyncedValue" : "Provide only the requested output. Omit introductions, acknowledgments, setup commentary, and closing remarks.\n\nYour response, including code and inline comments, MUST be contained within a SINGLE markdown code block. Do NOT break the response into separate sections, distinct code blocks, or conversational text outside the block. \nPlace any neccessary narrative context, instructions, or documentation as code comments (e.g., `#` or `\/\/`) inside the single code block so the entire output can be copied and pasted at once without syntax errors.",
+        "lastSyncedAt" : "2026-12-06T17:53:32Z",
+        "lastSyncedValue" : "Output the entire requested deliverable inside a single Markdown code block without internal prose, commentary, or split blocks. Place any essential context or instructions outside the code block.",
         "shortcut" : "xblock",
         "syncEnabled" : true
       },
       "title" : "Provide results in Code Block",
-      "updatedAt" : "2026-10-10T22:44:59Z",
-      "value" : "Provide only the requested output. Omit introductions, acknowledgments, setup commentary, and closing remarks.\n\nYour response, including code and inline comments, MUST be contained within a SINGLE markdown code block. Do NOT break the response into separate sections, distinct code blocks, or conversational text outside the block. \nPlace any neccessary narrative context, instructions, or documentation as code comments (e.g., `#` or `\/\/`) inside the single code block so the entire output can be copied and pasted at once without syntax errors.",
-      "visibility" : "private"
+      "updatedAt" : "2026-12-06T17:53:25Z",
+      "value" : "Output the entire requested deliverable inside a single Markdown code block without internal prose, commentary, or split blocks. Place any essential context or instructions outside the code block.",
+      "visibility" : "public"
     },
     {
       "categoryId" : "prompt-reuse",
@@ -1072,6 +1072,46 @@
       "updatedAt" : "2026-11-17T03:41:00Z",
       "value" : "Extract the core text into a clean, natural-sounding Text-to-Speech script, outputting only the spoken words from the very first word to the very last without any greetings, meta-text, structural labels, or closing remarks. Strip away all URLs, markdown syntax, HTML tags, citations, page numbers, headers, footers, bylines, and copyright notices. Format section headings as standalone sentences ending with a period, convert bulleted lists into complete flowing sentences, and separate paragraphs with a single blank line. Omit decorative visuals while converting essential data from tables or charts into smooth, conversational sentences. Expand abbreviations and symbols into full words, such as turning \"e.g.\" into \"for example\" and \"%\" into \"percent,\" while keeping spoken acronyms like \"NASA\" intact and hyphenating initialisms like \"F-B-I\" for letter-by-letter pronunciation. Write out all numbers, dates, and currency phonetically, such as rendering \"$4.5M\" as \"four point five million dollars\" and \"1990s\" as \"nineteen nineties.\" Finally, break overly dense sentences into shorter rhythmic clauses, remove disruptive parenthetical asides, and preserve the exact meaning, tone, and factual accuracy of the source without summarizing substantive body text.",
       "visibility" : "private"
+    },
+    {
+      "categoryId" : "prompt-reuse",
+      "createdAt" : "2026-11-29T04:58:03Z",
+      "favorite" : false,
+      "id" : "phrase-49433F37-AC39-4BA7-BBA7-E6D235E3268F",
+      "summary" : "",
+      "tags" : [
+
+      ],
+      "textReplacement" : {
+        "lastSyncedAt" : "2026-11-29T04:58:09Z",
+        "lastSyncedValue" : "Critically analyze the target above without modifying any existing files or artifacts. Follow this two-phase gated workflow:\n\n## Phase 1: Critique & Meta-Prompt\n1. Identify flaws, gaps, risks, and high-leverage improvements in the target.\n2. Draft a structured **Meta-Prompt** that instructs a fresh session on how to resolve those issues.\n3. Present your key findings, any trade-off choices, and the draft Meta-Prompt for approval—then **STOP and wait for my reply**.\n\n**3-Digit Choice Protocol:**\n- Assign a unique 3-digit code to every decision option, individual fix, and overall approval action (e.g., Approve All, Revise) so I can respond using only code(s).\n- Codes must maintain a minimum Hamming distance of 2 (differing from every other active code in at least two digit positions) and avoid sequential or repeating numbers (e.g., `284`, `519`, `763`—never `101`\/`102` or `333`).\n\n## Phase 2: Handoff & Resume (Run ONLY After Approval)\nAfter I reply with my selected code(s):\n1. Create a handoff file in the working directory or scratchpad (if no filesystem is available, output it inside a standalone Markdown code block).\n2. Be dense and factual—zero narrative. Include **only** details absent from existing files\/artifacts, git\/version history, or persistent memory.\n3. Include these exact sections: `Objective`, `Status`, `Relevant Context`, `Constraints`, `Decisions` (reflecting my chosen codes), `Open Issues`, and `Next Steps` (incorporating the approved Meta-Prompt).\n4. Output a **Resume Prompt** inside a separate code block (max 3 lines) referencing the handoff file path (or pasted handoff block). It must instruct the new session to read the handoff, verify all claims against the current state\/artifacts before acting, and execute.\n\nTarget: \n",
+        "shortcut" : "xcritique",
+        "syncEnabled" : true
+      },
+      "title" : "Critique Something",
+      "updatedAt" : "2026-11-29T04:58:03Z",
+      "value" : "Critically analyze the target above without modifying any existing files or artifacts. Follow this two-phase gated workflow:\n\n## Phase 1: Critique & Meta-Prompt\n1. Identify flaws, gaps, risks, and high-leverage improvements in the target.\n2. Draft a structured **Meta-Prompt** that instructs a fresh session on how to resolve those issues.\n3. Present your key findings, any trade-off choices, and the draft Meta-Prompt for approval—then **STOP and wait for my reply**.\n\n**3-Digit Choice Protocol:**\n- Assign a unique 3-digit code to every decision option, individual fix, and overall approval action (e.g., Approve All, Revise) so I can respond using only code(s).\n- Codes must maintain a minimum Hamming distance of 2 (differing from every other active code in at least two digit positions) and avoid sequential or repeating numbers (e.g., `284`, `519`, `763`—never `101`\/`102` or `333`).\n\n## Phase 2: Handoff & Resume (Run ONLY After Approval)\nAfter I reply with my selected code(s):\n1. Create a handoff file in the working directory or scratchpad (if no filesystem is available, output it inside a standalone Markdown code block).\n2. Be dense and factual—zero narrative. Include **only** details absent from existing files\/artifacts, git\/version history, or persistent memory.\n3. Include these exact sections: `Objective`, `Status`, `Relevant Context`, `Constraints`, `Decisions` (reflecting my chosen codes), `Open Issues`, and `Next Steps` (incorporating the approved Meta-Prompt).\n4. Output a **Resume Prompt** inside a separate code block (max 3 lines) referencing the handoff file path (or pasted handoff block). It must instruct the new session to read the handoff, verify all claims against the current state\/artifacts before acting, and execute.\n\nTarget: \n",
+      "visibility" : "public"
+    },
+    {
+      "categoryId" : "prompt-reuse",
+      "createdAt" : "2026-12-03T15:44:46Z",
+      "favorite" : false,
+      "id" : "phrase-FA7BC6C6-CBA1-47BB-B8A6-5CFA5BE9B224",
+      "summary" : "Directs agent to look in Bullfinch if messages cannot be accessed directly.",
+      "tags" : [
+
+      ],
+      "textReplacement" : {
+        "lastSyncedAt" : "2026-12-03T15:44:51Z",
+        "lastSyncedValue" : "If you can’t directly access the iMessages or emails needed for a request, use Google Drive → My Drive → Bullfinch as a fallback. You can use the Comms Ingestion entry there to find recent communications.",
+        "shortcut" : "xingest",
+        "syncEnabled" : true
+      },
+      "title" : "Ingest messages from Bullfinch",
+      "updatedAt" : "2026-12-03T15:44:46Z",
+      "value" : "If you can’t directly access the iMessages or emails needed for a request, use Google Drive → My Drive → Bullfinch as a fallback. You can use the Comms Ingestion entry there to find recent communications.",
+      "visibility" : "private"
     }
   ],
   "settings" : {
@@ -1095,12 +1135,14 @@
       "xblock",
       "xcomp",
       "xcontext",
+      "xcritique",
       "xdarken",
       "xdid",
       "xfiles",
       "xhandoff",
       "xhoa",
       "xhoadocs",
+      "xingest",
       "xint",
       "xintro",
       "xlabel",
@@ -1123,9 +1165,9 @@
       "xtune"
     ],
     "paletteSource" : "Robert Brown Fabric Collection",
-    "textReplacementLastSyncAt" : "2026-11-17T03:41:05Z"
+    "textReplacementLastSyncAt" : "2026-12-07T18:21:56Z"
   },
-  "updatedAt" : "2026-11-17T03:41:05Z",
+  "updatedAt" : "2026-12-07T18:21:56Z",
   "variables" : [
     {
       "id" : "var-1783398724430",
