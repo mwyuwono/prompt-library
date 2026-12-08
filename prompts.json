@@ -1081,6 +1081,25 @@
         ]
       },
       {
+        "id": "steel-plate-engraving",
+        "name": "Steel-Plate Engraving",
+        "description": "Black ink on aged paper with fine hatching.",
+        "image": "https://prompt-library-assets-009019643313.s3.amazonaws.com/prompt-previews/architectural-rendering-steel-plate-engraving-classical-house-preview.png",
+        "template": "Restyle the uploaded image as a 19th-century architectural steel-plate engraving in black ink on aged off-white paper. Render{{flat_elevation}} using crisp, ruled linework for columns, moldings, and trim, with fine parallel hatching for wall surfaces. Treat windows as dark, heavily hatched panes contrasted by bright, uninked muntins and frames, and use upper-left lighting to cast sharp shadows under overhangs against a blank paper background with a minimal etched ground line.",
+        "instructions": "Upload the architectural source image.",
+        "variables": [
+          {
+            "name": "flat_elevation",
+            "label": "Flat Elevation",
+            "inputType": "toggle",
+            "control": "switch",
+            "labels": ["Off", "On"],
+            "options": ["", " a flat orthographic elevation"],
+            "value": ""
+          }
+        ]
+      },
+      {
         "id": "chinoiserie-mural-facade",
         "name": "Chinoiserie Wallpaper Facade",
         "description": "Hand-painted Chinoiserie wallpaper facade.",
