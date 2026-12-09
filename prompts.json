@@ -3272,5 +3272,38 @@
         ]
       }
     ]
-  }
+  },
+    {
+        "id": "block-in-to-image",
+        "title": "Block-In to Image",
+        "description": "Creates a new image from the rough composition of a block-in.",
+        "category": "Art",
+        "icon": "image",
+        "customOrder": 35,
+        "modifiedAt": "2026-12-09T02:27:43.310Z",
+        "instructions": "1. Enter the desired medium or style and describe what should be in focus.\n2. Add any optional scene notes.\n3. Submit the compiled prompt with the rough block-in attached.",
+        "template": "Create a new image in the following medium and style: {{desired_style}}.\n\nUse the attached block-in only for the framing, rough placement and scale of the main subject, and the balance of large shapes and negative space. Treat all marks, including recognizable elements, as spatial cues. Discard their specific identities, outlines, colors, textures, and lighting. Take the subject’s identity and any required scene details from the written brief.\n\nMake {{what_to_focus_on}} the sole area of crisp focus. Give it the clearest edges, richest detail, and surface treatment appropriate to the medium. In photography, use natural optical falloff. In other media, let edge clarity, detail, and contrast diminish away from the focal area.\n\nInvent a cohesive setting around the subject. Use faint peripheral marks and open areas as room to develop the scene freely. Give the surroundings softer edges, gentler contrast, and fewer fine details so they support the focal area.\n\nUse lighting, shadows, tonal transitions, and color that fit the chosen medium and style. Give the scene a convincing sense of depth through the visual language of that medium.\n\nAdditional notes may specify scene details while the block-in serves only as a guide to composition: {{additional_notes}}",
+        "variables": [
+            {
+                "name": "desired_style",
+                "label": "Medium and Style",
+                "placeholder": "e.g., Natural-light editorial photography, loose gouache, or charcoal drawing",
+                "value": ""
+            },
+            {
+                "name": "what_to_focus_on",
+                "label": "What to Focus On",
+                "placeholder": "e.g., The chipped rim of a hand-thrown ceramic bowl",
+                "value": ""
+            },
+            {
+                "name": "additional_notes",
+                "label": "Additional Notes (Optional)",
+                "placeholder": "e.g., Diffused morning light and a quiet earth-tone palette",
+                "value": "",
+                "inputType": "textarea",
+                "rows": 3
+            }
+        ]
+    }
 ]
