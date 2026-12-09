@@ -3280,16 +3280,9 @@
         "category": "Art",
         "icon": "image",
         "customOrder": 35,
-        "modifiedAt": "2026-12-09T02:27:43.310Z",
-        "instructions": "1. Enter the desired medium or style and describe what should be in focus.\n2. Add any optional scene notes.\n3. Submit the compiled prompt with the rough block-in attached.",
-        "template": "Create a new image in the following medium and style: {{desired_style}}.\n\nUse the attached block-in only for the framing, rough placement and scale of the main subject, and the balance of large shapes and negative space. Treat all marks, including recognizable elements, as spatial cues. Discard their specific identities, outlines, colors, textures, and lighting. Take the subject’s identity and any required scene details from the written brief.\n\nMake {{what_to_focus_on}} the sole area of crisp focus. Give it the clearest edges, richest detail, and surface treatment appropriate to the medium. In photography, use natural optical falloff. In other media, let edge clarity, detail, and contrast diminish away from the focal area.\n\nInvent a cohesive setting around the subject. Use faint peripheral marks and open areas as room to develop the scene freely. Give the surroundings softer edges, gentler contrast, and fewer fine details so they support the focal area.\n\nUse lighting, shadows, tonal transitions, and color that fit the chosen medium and style. Give the scene a convincing sense of depth through the visual language of that medium.\n\nAdditional notes may specify scene details while the block-in serves only as a guide to composition: {{additional_notes}}",
+        "modifiedAt": "2026-12-09T03:02:01.553Z",
+        "instructions": "1. Choose a style preset or select Custom Style to enter your own.\n2. Describe what should be in focus and add any optional scene notes.\n3. Submit the compiled prompt with your rough block-in attached.",
         "variables": [
-            {
-                "name": "desired_style",
-                "label": "Medium and Style",
-                "placeholder": "e.g., Natural-light editorial photography, loose gouache, or charcoal drawing",
-                "value": ""
-            },
             {
                 "name": "what_to_focus_on",
                 "label": "What to Focus On",
@@ -3303,6 +3296,102 @@
                 "value": "",
                 "inputType": "textarea",
                 "rows": 3
+            }
+        ],
+        "variations": [
+            {
+                "id": "custom-style",
+                "name": "Custom Style",
+                "description": "Specify your own medium and style.",
+                "template": "Create a new image in the following medium and style: {{desired_style}}.\n\nUse the attached block-in only for the framing, rough placement and scale of the main subject, and the balance of large shapes and negative space. Treat all marks, including recognizable elements, as spatial cues. Discard their specific identities, outlines, colors, textures, and lighting. Take the subject’s identity and any required scene details from the written brief.\n\nMake {{what_to_focus_on}} the sole area of crisp focus. Give it the clearest edges, richest detail, and surface treatment appropriate to the medium. In photography, use natural optical falloff. In other media, let edge clarity, detail, and contrast diminish away from the focal area.\n\nInvent a cohesive setting around the subject. Use faint peripheral marks and open areas as room to develop the scene freely. Give the surroundings softer edges, gentler contrast, and fewer fine details so they support the focal area.\n\nUse lighting, shadows, tonal transitions, and color that fit the chosen medium and style. Give the scene a convincing sense of depth through the visual language of that medium.\n\nAdditional notes may specify scene details while the block-in serves only as a guide to composition: {{additional_notes}}",
+                "variables": [
+                    {
+                        "name": "desired_style",
+                        "label": "Medium and Style",
+                        "placeholder": "e.g., Natural-light editorial photography, loose gouache, or charcoal drawing",
+                        "value": ""
+                    },
+                    {
+                        "name": "what_to_focus_on",
+                        "label": "What to Focus On",
+                        "placeholder": "e.g., The chipped rim of a hand-thrown ceramic bowl",
+                        "value": ""
+                    },
+                    {
+                        "name": "additional_notes",
+                        "label": "Additional Notes (Optional)",
+                        "placeholder": "e.g., Diffused morning light and a quiet earth-tone palette",
+                        "value": "",
+                        "inputType": "textarea",
+                        "rows": 3
+                    }
+                ]
+            },
+            {
+                "id": "large-format-color-photograph",
+                "name": "Large-Format Color Photograph",
+                "description": "Observational color photography with soft contrast and clean, film-like tones.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nCreate a large-format fine-art color photograph informed by Tina Barney’s observational work. Use naturalistic, deliberately balanced color, a restrained painterly palette, creamy whites, and open shadows with dimensional color. Keep the light plausible for the setting, with soft but controlled contrast and quiet psychological presence. When people are specified, let their posture and environment carry the sense of intimacy and distance.\n\nGive the focal area clean micro-detail, subtle natural imperfections, and the tonal latitude of a modern medium-format capture. Aim for smooth transitions and film-like color depth with no visible grain. Keep skin and surfaces natural. Avoid HDR halos, exaggerated sharpness, cosmetic smoothing, and theatrical lighting.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}"
+            },
+            {
+                "id": "wet-plate-black-white",
+                "name": "Wet-Plate Black & White",
+                "description": "Collodion monochrome with antique-lens falloff and subtle emulsion marks.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nCreate a large-format black-and-white wet-plate collodion photograph informed by Sally Mann’s process. Set an antique lens’s very shallow plane of focus on the specified subject detail, with rapid falloff into painterly bokeh and atmospheric softness. A slight zoom adjustment is acceptable if it improves balance while keeping the major spatial relationships intact.\n\nUse gloomy, directional light and the tonal separation of a fine-art print. Keep subtle detail in deep blacks and let whites glow. Allow faint chemical swirls, slight emulsion irregularities near the edges, and a soft natural vignette. Keep those marks subordinate to the image, with a tactile, hand-printed finish and no heavy distressing.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}"
+            },
+            {
+                "id": "edward-hopper-architectural",
+                "name": "Edward Hopper (Architectural)",
+                "description": "Geometric oil painting with low-angle light, long shadows, and sparse architecture.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nPaint in an architectural oil style informed by Edward Hopper. Build the space from broad rectangular planes and strong horizontal and vertical divisions. Use low-angle late-afternoon or artificial light to cast long diagonal shadows. Let hard light boundaries divide the space into distinct value fields, with the clearest shape and edge relationships at the specified focus.\n\nAnchor the palette in subdued ochre, brick red, teal-green, and cream. Place a small saturated yellow or red note off-center if it supports the focus. Use thin, smooth paint in shadows and slightly thicker, drier brushwork on lit planes. Use the block-in’s existing crop and empty space to suggest distance and stillness. Keep the silhouette, pose, or structural cues of the written subject legible as you simplify its proportions and detail. Keep activity sparse and architectural ornament understated.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}"
+            },
+            {
+                "id": "contemporary-architectural-watercolor",
+                "name": "Contemporary Architectural Watercolor",
+                "description": "Precise graphite and ink with luminous washes on white cotton paper.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nRender the written architecture in watercolor, graphite, and ink on fresh natural-white heavy cotton paper. Respect the block-in’s framing, perspective cues, and major proportions. Use the written brief for exact geometry and required structural details, then resolve the architecture consistently within those cues.\n\nGive the focal architecture taut contours, precise graphite alignment marks, and layered watercolor. Use deep carbon black and Payne’s gray in shadow, with crisp washes in recesses and under projections as the scene warrants. Where appropriate, use burnt sienna and terracotta for brick, raw umber and cedar for weathered surfaces, and reserve clean paper whites for trim and highlights.\n\nSimplify trees, neighboring structures, and other entourage into lighter graphite and broad washes of sap green, olive, and slate blue. Let their edges and detail fade at the margins. Keep the sheet matte, clean, and unaged, with bold tonal depth and hand-drafted clarity.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}"
+            },
+            {
+                "id": "milton-avery-oil",
+                "name": "Milton Avery Oil Painting",
+                "description": "Loose figurative oils with soft silhouettes and flattened color masses.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nPaint a loose early-modernist oil study informed by Milton Avery and mid-century figurative expressionism. Use the style reference at {{avery_style_reference}} for color, paint handling, and edge behavior. Draw the subject and scene details from the written brief.\n\nBuild simplified silhouettes and flattened space from broad wet strokes, imperfect contours, and gestural color masses. Keep edges generally soft, with just enough definition at the focal area to establish the hierarchy. Keep faces, textures, and secondary elements understated. Use olive, smoky blue-gray, warm cream, charcoal, ochre, and earth brown, with one or two small saturated accents. Use diffuse light and minimal cast shadow. Let temperature, opacity, and brush direction carry form. Keep the surface direct and visibly worked, with a quiet, tenderly melancholy mood.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}",
+                "instructions": "Attach the listed style reference alongside your block-in when your image model accepts multiple images.",
+                "referenceImages": [
+                    {
+                        "variable": "avery_style_reference",
+                        "label": "Style Reference",
+                        "path": "https://prompt-library-assets-009019643313.s3.amazonaws.com/reference-images/Images/Matt/milton-avery-oil-style-reference.png",
+                        "instructions": "Use this reference for the loose early-modernist oil handling, muted olive/blue-gray/cream/ochre palette, flattened figurative forms, soft-edged contouring, and quiet, melancholy mood."
+                    }
+                ]
+            },
+            {
+                "id": "quiet-architectural-oil-study",
+                "name": "Quiet Architectural Oil Study",
+                "description": "Low-chroma observational oils with matte scumbling and spare geometry.",
+                "template": "Create a single finished image from the written brief and the attached rough block-in. Use the block-in only for framing, approximate placement and scale, and the balance of large shapes and negative space. Treat recognizable elements, colors, textures, and lighting in the block-in as incidental. Take the subject and required scene details from the written brief, and invent a cohesive setting for the rest.\n\nMake {{what_to_focus_on}} the visual focus. Give it the strongest definition appropriate to the medium. Let the surroundings recede through softer edges, gentler contrast, or fewer fine details.\n\nPaint a small, intimate oil study with an early-twentieth-century observational character. Synthesize the shared palette, brushwork, surface, edge handling, and atmosphere of these style references:\n- {{quiet_oil_interior_reference}}\n- {{quiet_oil_window_reference}}\n- {{quiet_oil_facade_reference}}\n\nDraw the subject and its essential details from the written brief. Use the references for the way the scene is painted. Reduce forms to stable masses, flattened planes, and dark-light rhythms. Favor strong verticals and horizontals, slightly compressed depth, and generous quiet areas. If a person is specified, retain the identity cues requested in the brief and simplify secondary features.\n\nUse plaster cream, ivory, smoky gray, blue-gray, charcoal, umber, and muted red-brown. Restrict rust, ochre, or pale blue to small accents. Group pale matte lights, soft midtones, and near-black anchors into broad fields under quiet diffuse light. Use dragged strokes, dry scumbles, thin rubbed paint, occasional bristle marks, and opaque notes on a lightly textured matte surface. Give focal forms firm edges and let peripheral edges dissolve. Keep the paint economical and the mood solitary and attentive. Avoid glossy digital finish, theatrical lighting, and decorative detail.\n\nUse any additional scene details within the composition-only reference rule: {{additional_notes}}",
+                "instructions": "Attach the listed style references alongside your block-in when your image model accepts multiple images.",
+                "referenceImages": [
+                    {
+                        "variable": "quiet_oil_interior_reference",
+                        "label": "Interior Palette and Surface Reference",
+                        "path": "https://prompt-library-assets-009019643313.s3.amazonaws.com/reference-images/style-references/quiet-architectural-oil-interior-reference.jpg",
+                        "instructions": "Use the Interior Palette and Surface Reference for matte oil texture, dry-brushed gray-blue and umber planes, dark furniture anchors, close cropped framing, and intimate stillness."
+                    },
+                    {
+                        "variable": "quiet_oil_window_reference",
+                        "label": "Window Massing and Negative Space Reference",
+                        "path": "https://prompt-library-assets-009019643313.s3.amazonaws.com/reference-images/style-references/quiet-architectural-oil-window-reference.jpg",
+                        "instructions": "Use the Window Massing and Negative Space Reference for spare geometry, compressed depth, broad cream and charcoal value fields, economical detail, and quiet architectural rhythm."
+                    },
+                    {
+                        "variable": "quiet_oil_facade_reference",
+                        "label": "Facade Brushwork and Rhythm Reference",
+                        "path": "https://prompt-library-assets-009019643313.s3.amazonaws.com/reference-images/style-references/quiet-architectural-oil-facade-reference.jpg",
+                        "instructions": "Use the Facade Brushwork and Rhythm Reference for chalky cream paint, deep roof and window masses, restrained rust accents, repeated dark-light openings, and visibly dragged bristle strokes."
+                    }
+                ]
             }
         ]
     }
